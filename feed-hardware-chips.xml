@@ -5,9 +5,89 @@
     <link>https://slametalbarkah.github.io/allnews8/</link>
     <description>Curated English news feed for Hardware & Chips.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:57:56 +0700</lastBuildDate>
-    <pubDate>Wed, 30 Dec 2026 10:57:56 +0700</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:07:57 +0700</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 22:07:57 +0700</pubDate>
     
+            <item>
+                <title>China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tbs--4447.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tbs--4447.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:20:00 +0700</pubDate>
+                <description>One of the good things about visiting industry events like TSMC's OIP Ecosystem Workshop is to see things that nobody else has seen. And indeed, Innosilicon, a China-based developer of semiconductor IP and various processors, demonstrated what appears to be one of the industry's ...</description>
+            </item>
+            <item>
+                <title>Tech Report: Show HN: Open-source formal property verification(FPV) for chip design</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/tech-report-show-hn-open-source-formal-property-verificationfpv-f-4526.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/tech-report-show-hn-open-source-formal-property-verificationfpv-f-4526.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:08:08 +0700</pubDate>
+                <description>Kepler-Formal is a formal verification tool for digital designs, with three
+modes:. The Naja interchange format is meant for
+designs edited with najaeda: its stable
+indices let a run check only the edited scopes. For technology library, the tool supports the Liberty format while ...</description>
+            </item>
+            <item>
+                <title>Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resi-4450.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resi-4450.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:00:00 +0700</pubDate>
+                <description>Despite its performance benefits in some games, Nvidia never added Resizable BAR support to its GeForce RTX 20- and GTX 16-series (codenamed Turing) graphics cards. Now, a developer who goes by the name Wallsy has released Scorpion’s Rebar, a free tool on GitHub that enables the ...</description>
+            </item>
+            <item>
+                <title>Prediction: Nvidia Will Be Worth This Much by Year-End 2027</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/prediction-nvidia-will-be-worth-this-much-by-year-end-2027-5142.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/prediction-nvidia-will-be-worth-this-much-by-year-end-2027-5142.html</guid>
+                <pubDate>Wed, 30 Dec 2026 19:43:01 +0700</pubDate>
+                <description>By John Ballard – Dec 30, 2026 at 7:43AM EST. 10 stocks we like better than Nvidia ›. Sources indicate that shares of Nvidia (NVDA -1.23%) have pulled back sharply from their October high, even as the tech giant's sales continue to grow rapidly. That sell-off has pushed the stock...</description>
+            </item>
+            <item>
+                <title>4 uses for my CPU's integrated graphics even though I own an RTX 4090</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/4-uses-for-my-cpus-integrated-graphics-even-though-i-own-an-rtx-4-4744.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/4-uses-for-my-cpus-integrated-graphics-even-though-i-own-an-rtx-4-4744.html</guid>
+                <pubDate>Wed, 30 Dec 2026 19:00:22 +0700</pubDate>
+                <description>I'd been on AM4 for so long that I almost forgot that the 9800X3D I upgraded to earlier this year has an integrated GPU. Really, all I cared about when I upgraded to this CPU was the performance uplift I'd get in CPU-bound games like Valorant and Counter-Strike 2. And considering...</description>
+            </item>
+            <item>
+                <title>Tech Report: The 8 Linux Distros Built for Gaming</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/tech-report-the-8-linux-distros-built-for-gaming-4729.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/tech-report-the-8-linux-distros-built-for-gaming-4729.html</guid>
+                <pubDate>Wed, 30 Dec 2026 17:13:00 +0700</pubDate>
+                <description>PC gaming on Linux is gaining momentum, thanks in large part to advances in Wine and Valve's Proton compatibility layer, along with the popularity of SteamOS on the Steam Deck and other gaming handhelds. While most mainstream Linux distributions can run games, gaming-focused dist...</description>
+            </item>
+            <item>
+                <title>Over 200 ASUS laptop models affected by unpatched TouchPad security flaw</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/over-200-asus-laptop-models-affected-by-unpatched-touchpad-securi-4753.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/over-200-asus-laptop-models-affected-by-unpatched-touchpad-securi-4753.html</guid>
+                <pubDate>Wed, 30 Dec 2026 16:42:34 +0700</pubDate>
+                <description>ASUS has issued a security advisory warning customers that a severe exploit has been discovered that impacts over 200 older laptop models that shipped with a number of old TouchPad drivers. Recent findings suggest that the models in question are on average around a decade old at ...</description>
+            </item>
+            <item>
+                <title>The start of the affair: Jensen Huang, Alice Huang and China’s chip pipeline</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/the-start-of-the-affair-jensen-huang-alice-huang-and-chinas-chip--4271.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/the-start-of-the-affair-jensen-huang-alice-huang-and-chinas-chip--4271.html</guid>
+                <pubDate>Wed, 30 Dec 2026 15:46:48 +0700</pubDate>
+                <description>You have reached your maximum number of saved items. Remove items from your saved list to add more. You've used all of your gift articles. 3 more will become available on the 1st of every month. Jensen Huang was stirring risotto inside a giant wheel of cheese. It was the holiday ...</description>
+            </item>
+            <item>
+                <title>(2nd LD) Seoul shares sink over 1 pct on chip curbs, Cuba strikes on last trading day of year</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/2nd-ld-seoul-shares-sink-over-1-pct-on-chip-curbs-cuba-strikes-on-5101.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/2nd-ld-seoul-shares-sink-over-1-pct-on-chip-curbs-cuba-strikes-on-5101.html</guid>
+                <pubDate>Wed, 30 Dec 2026 14:36:45 +0700</pubDate>
+                <description>(ATTN: ADDS bond yields at bottom; CHANGES photo). Industry observers note that SEOUL, Dec. 30 (Yonhap) -- South Korean stocks fell by more than 1 percent Wednesday, the final trading day of the year, weighed down by concerns over potential restrictions on artificial intelligence...</description>
+            </item>
+            <item>
+                <title>China blames Taiwan for betraying its own interests over US chip Bill</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip--4381.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip--4381.html</guid>
+                <pubDate>Wed, 30 Dec 2026 13:13:00 +0700</pubDate>
+                <description>China stated that the US' export controls on advanced AI chips will also hit Taiwan's chip supply chain. It has been revealed that A Taiwan flag banner is displayed on a building as pedestrians walk past in Taipei, Taiwan, on Nov 18, 2026. (Photo: Reuters/Ann Wang). HONG KONG: Ch...</description>
+            </item>
+            <item>
+                <title>The chip war has entered a dangerous new phase</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/the-chip-war-has-entered-a-dangerous-new-phase-4349.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/the-chip-war-has-entered-a-dangerous-new-phase-4349.html</guid>
+                <pubDate>Wed, 30 Dec 2026 10:42:04 +0700</pubDate>
+                <description>Few people have lobbied harder to sell artificial-intelligence technology to China than Jensen Huang. The boss of Nvidia, a Silicon Valley chip giant, likes to say that the best way to beat China in AI is to keep it hooked on American chips. Yet Mr Huang may have done more than a...</description>
+            </item>
             <item>
                 <title>Tokyo retailers say about 70% of their 2026 CPU sales were AMD Ryzen</title>
                 <link>https://slametalbarkah.github.io/allnews8/artikel/tokyo-retailers-say-about-70-of-their-2026-cpu-sales-were-amd-ryz-1859.html</link>
@@ -35,83 +115,6 @@
                 <guid>https://slametalbarkah.github.io/allnews8/artikel/paralyzed-ont-man-one-of-6-canadians-with-elon-musks-neuralink-br-653.html</guid>
                 <pubDate>Wed, 30 Dec 2026 05:49:23 +0700</pubDate>
                 <description>Jackson Harding doesn’t remember the exact moment he opened his eyes in the ICU. For days, everything was a real ‘haze’. But somewhere along the way, as he listened to conversations happening around him and medical staff coming and going, he began to piece tidbits of information ...</description>
-            </item>
-            <item>
-                <title>A Linux developer claims to beat macOS on battery life, on Apple's own laptop</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/a-linux-developer-claims-to-beat-macos-on-battery-life-on-apples--1874.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/a-linux-developer-claims-to-beat-macos-on-battery-life-on-apples--1874.html</guid>
-                <pubDate>Wed, 30 Dec 2026 05:28:32 +0700</pubDate>
-                <description>Cutting corners: Apple says the 16-inch M4 Max MacBook Pro can stream video for up to 21 hours. Install Linux on the same laptop, though, and browser video used to last less than 12 hours, by one developer's estimate. Now that same developer has put together a batch of fixes that...</description>
-            </item>
-            <item>
-                <title>Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/tech-rally-lifts-emerging-market-stocks-as-chip-concerns-ease-2627.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/tech-rally-lifts-emerging-market-stocks-as-chip-concerns-ease-2627.html</guid>
-                <pubDate>Wed, 30 Dec 2026 04:56:02 +0700</pubDate>
-                <description>(Bloomberg) -- Emerging-market stocks bounced back from Monday’s losses, led by technology shares, as concerns over the US strike on Cuba and chip-export controls eased. The benchmark MSCI emerging-market equity index gained 1.1%, snapping a two-day losing streak, while its compa...</description>
-            </item>
-            <item>
-                <title>ASUS states stop using 239 older laptop models over a touchpad driver flaw</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/asus-states-stop-using-239-older-laptop-models-over-a-touchpad-dr-1901.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/asus-states-stop-using-239-older-laptop-models-over-a-touchpad-dr-1901.html</guid>
-                <pubDate>Wed, 30 Dec 2026 04:26:30 +0700</pubDate>
-                <description>Industry observers note that ASUS has issued an update to its official support advisory to tell owners of 239 specific notebook models to stop using them because of a high-severity security flaw in their touchpad drivers. Only the models named in the advisory are affected; a lapt...</description>
-            </item>
-            <item>
-                <title>Nvidia chips found in Iranian drones that attacked US soldiers, having possibly travelled there from Asia</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/nvidia-chips-found-in-iranian-drones-that-attacked-us-soldiers-ha-1051.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/nvidia-chips-found-in-iranian-drones-that-attacked-us-soldiers-ha-1051.html</guid>
-                <pubDate>Wed, 30 Dec 2026 04:25:00 +0700</pubDate>
-                <description>US intelligence agencies found Nvidia processors in Iranian drones examined after attacks on American military installations across the Middle East. Investigators traced the hardware to intermediaries in Southeast Asia and China, despite Washington's longstanding ban on semicondu...</description>
-            </item>
-            <item>
-                <title>LG is teasing a 17-inch Gram Pro laptop with RTX 5060 graphics under 3.5 pounds</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/lg-is-teasing-a-17-inch-gram-pro-laptop-with-rtx-5060-graphics-un-1879.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/lg-is-teasing-a-17-inch-gram-pro-laptop-with-rtx-5060-graphics-un-1879.html</guid>
-                <pubDate>Wed, 30 Dec 2026 03:09:00 +0700</pubDate>
-                <description>Something to look forward to: LG is teasing what it describes as the world's lightest 17-inch Aerominum laptop with RTX 5060 graphics. The LG Gram Pro 17 pairs a GeForce RTX 5060 laptop GPU with a 17-inch WQXGA+ IPS touchscreen. LG claims the display features an anti-glare coatin...</description>
-            </item>
-            <item>
-                <title>Breaking: I've controlled my Android phone from my laptop for weeks; now it's hard to go back</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/breaking-ive-controlled-my-android-phone-from-my-laptop-for-weeks-990.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/breaking-ive-controlled-my-android-phone-from-my-laptop-for-weeks-990.html</guid>
-                <pubDate>Wed, 30 Dec 2026 03:00:17 +0700</pubDate>
-                <description>In a recent development, I spend most of my working hours on my laptop. It's more convenient for browsing the web, writing articles, and getting things done than my Android phone. But there's one thing that constantly interrupts my workflow: having to pick up my phone every time ...</description>
-            </item>
-            <item>
-                <title>What is considered a mid-range CPU?</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/what-is-considered-a-mid-range-cpu-879.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/what-is-considered-a-mid-range-cpu-879.html</guid>
-                <pubDate>Wed, 30 Dec 2026 00:15:00 +0700</pubDate>
-                <description>Labeling a CPU as mid-range can depend on how you plan to use it, and manufacturer marketing can make it more confusing. Industry observers note that when you're shopping for a new PC, it's totally understandable to be baffled by a desktop or laptop's spec sheet, and this is espe...</description>
-            </item>
-            <item>
-                <title>Samsung’s speedy 32-inch Odyssey G7 gaming monitor is an incredible $400 off, an all-time low</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/samsungs-speedy-32-inch-odyssey-g7-gaming-monitor-is-an-incredibl-904.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/samsungs-speedy-32-inch-odyssey-g7-gaming-monitor-is-an-incredibl-904.html</guid>
-                <pubDate>Wed, 30 Dec 2026 00:00:00 +0700</pubDate>
-                <description>If you’re looking to make the move to a premium 4K monitor, the 32-inch Samsung Odyssey OLED G7 G37SH 4K gaming monitor is on sale at Samsung for only $599 and is at an all-time low price. The dual-mode monitor is built for gaming, with a fast 165Hz refresh rate at native 4K UHD ...</description>
-            </item>
-            <item>
-                <title>Tech Report: US Markets Today: Nvidia shares struggle to stage year-end rebound, down 24% in 2026; what's weighing on the chip stock?</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/tech-report-us-markets-today-nvidia-shares-struggle-to-stage-year-2645.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/tech-report-us-markets-today-nvidia-shares-struggle-to-stage-year-2645.html</guid>
-                <pubDate>Tue, 29 Dec 2026 23:19:27 +0700</pubDate>
-                <description>Nvidia's year-end bounce has barely materialised, with shares trading largely flat at $141.3 per share in Tuesday's session, December 29, as rising US Treasury yields, regulatory uncertainty and concerns over the artificial intelligence (AI) trade continued to weigh on investor s...</description>
-            </item>
-            <item>
-                <title>Breaking: Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/breaking-soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ss-926.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/breaking-soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ss-926.html</guid>
-                <pubDate>Tue, 29 Dec 2026 23:06:35 +0700</pubDate>
-                <description>Sources indicate that thieves in South Korea are increasingly targeting used PC components, and even stealing SSDs, GPUs, and memory from machines on the factory floor, reports DigiTimes. Rising prices in the components markets have inevitably gone hand-in-hand with similar scale...</description>
-            </item>
-            <item>
-                <title>LG teases 3.46-pound, 17-inch RTX 5060 laptop — ‘world’s lightest 17-inch Aerominum laptop with GeForce RTX 5060 graphics’ weighs less than the 14-inch Razer Blade</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/lg-teases-346-pound-17-inch-rtx-5060-laptop-worlds-lightest-17-in-941.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/lg-teases-346-pound-17-inch-rtx-5060-laptop-worlds-lightest-17-in-941.html</guid>
-                <pubDate>Tue, 29 Dec 2026 22:25:41 +0700</pubDate>
-                <description>In a recent development, LG just teased its CES 2027 lineup of LG gram Pro laptops, including a 17-inch LG gram Pro with Nvidia's RTX 5060 laptop GPU, weighing in at just 1,570 grams (3.46 lbs). LG says it's the world's lightest 17-inch Aerominum laptop with RTX graphics, beating...</description>
             </item>
 </channel>
 </rss>
