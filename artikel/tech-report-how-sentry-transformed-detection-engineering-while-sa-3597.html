@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: How Sentry Transformed Detection Engineering While Saving $36,000 Annually with ClickHouse Security</title>
+    <meta name="description" content="Sentry is a powerhouse in application error monitoring, serving developers worldwide with their source-available SaaS platform. With nearly 400 employees a">
+    <meta name="keywords" content="tech, sentry, transformed, detection, engineering, while">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews8/artikel/tech-report-how-sentry-transformed-detection-engineering-while-sa-3597.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: How Sentry Transformed Detection Engineering While Saving $36,000 Annually with ClickHouse Security">
+    <meta property="og:description" content="Sentry is a powerhouse in application error monitoring, serving developers worldwide with their source-available SaaS platform. With nearly 400 employees a">
+    <meta property="og:image" content="https://clickhouse.com/_next/image?url=%2Fuploads%2FSentry_Customer_Story_blog_cover_yellow_699dbf5d19.png&w=1200&h=630&q=75">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews8/artikel/tech-report-how-sentry-transformed-detection-engineering-while-sa-3597.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T09:39:25+07:00">
+    <meta name="pubdate" content="2026-12-17T01:00:43+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: How Sentry Transformed Detection Engineering While Saving $36,000 Annually with ClickHouse Securi", "image": ["https://clickhouse.com/_next/image?url=%2Fuploads%2FSentry_Customer_Story_blog_cover_yellow_699dbf5d19.png&w=1200&h=630&q=75"], "datePublished": "2026-12-17T01:00:43+07:00", "dateModified": "2026-12-30T09:39:25+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews8/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews8/artikel/tech-report-how-sentry-transformed-detection-engineering-while-sa-3597.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews8/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews8/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: How Sentry Transformed Detection Engineering While Saving $36,000 Annually with ClickHouse Securi", "item": "https://slametalbarkah.github.io/allnews8/artikel/tech-report-how-sentry-transformed-detection-engineering-while-sa-3597.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: How Sentry Transformed Detection Engineering While Saving $36,000 A?", "acceptedAnswer": {"@type": "Answer", "text": "Sentry is a powerhouse in application error monitoring, serving developers worldwide with their source-available SaaS platform. With nearly 400 employees and growing fast, Geoff Goldsmith, a Senior Security Engineer, was responsible for managing the entire detection and response operation while jugg"}}, {"@type": "Question", "name": "What are the key details about Tech Report: How Sentry Transformed Detection Engineering While Saving $36,000 A?", "acceptedAnswer": {"@type": "Answer", "text": "\"We needed to be able to ramp up our detection engineering, with limited headcount and few hours in the day,\" Geoff explains."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-17T01:00:43+07:00">
+    <meta property="article:modified_time" content="2026-12-30T09:39:25+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: How Sentry Transformed Detection Engineering While Saving $36,000 Annually with ClickHouse Security">
+    <meta name="twitter:description" content="Sentry is a powerhouse in application error monitoring, serving developers worldwide with their source-available SaaS platform. With nearly 400 employees a">
+    <meta name="twitter:image" content="https://clickhouse.com/_next/image?url=%2Fuploads%2FSentry_Customer_Story_blog_cover_yellow_699dbf5d19.png&w=1200&h=630&q=75">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: How Sentry Transformed Detection Engineering While Saving $36,000 Annually with ClickHouse Security</h1>
+        <div class="meta-line">🌐 Source: <strong>Clickhouse</strong> &bull; 📅 <time datetime="2026-12-17T01:00:43+07:00">17 Dec 2026, 01:00 (13 days ago)</time> &bull; ⏱️ 4 min read (857 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: How Sentry Transformed Detection Engineering While Saving $36,000 Annually with ClickHouse Security%20https://slametalbarkah.github.io/allnews8/artikel/tech-report-how-sentry-transformed-detection-engineering-while-sa-3597.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: How Sentry Transformed Detection Engineering While Saving $36,000 Annually with ClickHouse Security&url=https://slametalbarkah.github.io/allnews8/artikel/tech-report-how-sentry-transformed-detection-engineering-while-sa-3597.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Sentry is a powerhouse in application error monitoring, serving developers worldwide with their source-available SaaS platform.</li><li style='margin-bottom:6px;'>"We needed to be able to ramp up our detection engineering, with limited headcount and few hours in the day," Geoff explains.</li><li style='margin-bottom:6px;'>Sources indicate that sentry's journey with ClickHouse Security began long before they became a customer.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-3597"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-3597"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-3597"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: How Sentry Transformed Detection Engineering While Saving $36,000 Annually with ClickHouse Security" loading="lazy" src="https://clickhouse.com/_next/image?url=%2Fuploads%2FSentry_Customer_Story_blog_cover_yellow_699dbf5d19.png&amp;w=1200&amp;h=630&amp;q=75" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-3597">Sentry is a powerhouse in application error monitoring, serving developers worldwide with their source-available SaaS platform. With nearly 400 employees and growing fast, Geoff Goldsmith, a Senior Security Engineer, was responsible for managing the entire detection and response operation while juggling bug bounty triage, core product fixes, and countless other security responsibilities.</p>
+<p>"We needed to be able to ramp up our detection engineering, with limited headcount and few hours in the day," Geoff explains.</p>
+<p>Sources indicate that sentry's journey with ClickHouse Security began long before they became a customer. For an entire year, Geoff served as a crucial design partner to the RunReveal team when they were just three people building their vision of a better SIEM.</p>
+<p>This early relationship gave him unique insight into ClickHouse Security's approach to solving security problems and their genuine commitment to listening to experienced detection engineers like himself.</p>
+<p>Industry observers note that the transparency was unlike anything he'd experienced. "The amount of transparency with ClickHouse Security is the highest I've had with any vendor," he notes.</p>
+<p>Recent findings suggest that sentry was already using a competing SIEM that was covering their needs. "It was all Python, really programmatic, and gave you a lot of control," said Geoff.</p>
+<p>But ClickHouse Security was able to cover Sentry's needs more affordably, all while acting as a partner that understood the realities of a modern security team. It wasn't about spending less—but spending smart. For a security team at a rapidly growing company, getting that budget back meant more resources for everything else they want to accomplish.</p>
+<p>The decision wasn't just about finding a cheaper alternative; it was about finding a partner who understood the reality of modern security teams and could help them do more with less.</p>
+<p>Sources indicate that the ROI of migrating to ClickHouse Security became apparent almost immediately. Shortly after implementation, ClickHouse Security's team flagged that Sentry was ingesting massive amounts of unnecessary GCP logs.</p>
+<p>"[The ClickHouse Security team] highlighted a particular log type being ingested. Immediately I wanted to know why we are generating and delivering so many logs downstream?" Geoff recalls.</p>
+<p>This conversation sparked a deeper investigation that revealed a configuration problem Sentry didn't even know they had. Within a week, Geoff had identified the root cause and eliminated 97% of the wasteful logging upstream.</p>
+<p>The financial impact of reducing this logging was immediate: roughly $100 in daily savings, translating to tens of thousands of dollars saved per year and significantly on the ingestion quota for ClickHouse Security.</p>
+<p id="sec-mid-3597">This moment also demonstrates the difference in vendor philosophy: While traditional SIEM providers benefit from higher data volumes, ClickHouse Security's success is tied to customer success, creating incentive alignment that is rare in the security vendor landscape.</p>
+<p>Sources indicate that beyond immediate cost savings, ClickHouse Security enabled Sentry to build a more sustainable approach to detection engineering. The platform became their primary logging source for all security data.</p>
+<p>Recent findings suggest that the architecture improvements were subtle but meaningful. Geoff particularly notes that ClickHouse Security's simpler infrastructure eliminates complexity that adds up over time.</p>
+<p>The relationship between Sentry and ClickHouse Security demonstrates how customer feedback can drive meaningful product improvements when vendors are genuinely committed to listening.</p>
+<p>Recent findings suggest that "We made a lot of product recommendations that were implemented pretty rapidly, and still are implemented rapidly," Geoff explains. This isn't about feature requests disappearing into a backlog; it's about experienced security practitioners directly influencing product development for the better.</p>
+<p>Industry observers note that this feedback loop created tangible improvements that directly addressed Sentry's operational needs. Geoff wanted deeper visibility into how their ClickHouse Security Pipelines were performing—were they dropping the right data? How effective were the configurations?</p>
+<p>"After chatting about this with the ClickHouse Security team, ClickHouse Security implemented Pipeline Metrics," Geoff explains. Now he and his team have complete, quantifiable performance metrics for their pipelines, giving them the operational transparency that's critical for a security team managing rapidly growing data.</p>
+<p>In a recent development, as Sentry's security program matures, ClickHouse Security provides the foundation for expansion without the traditional scaling fears. "It's our main logging source now for all security logging and is going to expand more with time," Geoff notes.</p>
+<p>The team's goals are "coverage-oriented," focusing on building comprehensive detection across their environment rather than worrying about whether their SIEM can handle the growth or whether costs will spiral out of control.</p>
+<p>This confidence comes from having a partner who proactively helps optimize costs rather than benefiting from inefficiency.</p>
+<p>ClickHouse Security delivered transformative value for Sentry, generating considerable annual savings through cost optimization while simultaneously improving their security posture. The platform's simplified infrastructure and code-first approach provided crucial operational efficiency gains that scale with limited headcount—essential for fast-growing companies facing traditional SIEM scaling challenges.</p>
+<p>Beyond typical vendor relationships, Sentry gained direct influence on ClickHouse Security's product roadmap through transparent collaboration, ensuring the platform evolved to meet their specific needs.</p>
+<p id="sec-end-3597">For security leaders at high-growth companies, Sentry's experience demonstrates how the right vendor partnership transforms operational constraints into competitive advantages, delivering immediate financial benefits while creating a scalable path forward for expanding security requirements.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="building-security-from-scratch-how-temporal-scaled-their-security-3600.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Building Security from Scratch: How Temporal Scaled Their Security Program with ClickHouse Security</a></li><li><a href="tech-report-claude-collected-hardware-serial-numbers-and-vpn-info-2992.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Claude collected hardware serial numbers and VPN information in fraud detection tests</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://clickhouse.com/blog/sentry-detection-engineering-clickhouse-security" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="former-olympic-ski-slopes-near-sarajevo-hope-for-a-strong-season--1502.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1502. Former Olympic ski slopes near Sarajevo hope for a stro</a></div>
+        <div><a href="building-security-from-scratch-how-temporal-scaled-their-security-3600.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #3600. Building Security from Scratch: How Temporal Scaled The &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-edf-awards-civil-engineering-contract-for-epr2-constr-3763.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3763. Tech Report: EDF awards civil engineering contract for EPR2 construction
+        </a>
+        
+        <a href="building-security-from-scratch-how-temporal-scaled-their-security-3600.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3600. Building Security from Scratch: How Temporal Scaled Their Security Program with ClickHouse Security
+        </a>
+        
+        <a href="tech-report-learning-cloud-native-engineering-beyond-tutorials-th-3571.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3571. Tech Report: Learning Cloud-Native Engineering Beyond Tutorials Through LFX
+        </a>
+        
+        <a href="tech-report-making-data-security-an-advantage-in-the-ai-era-3115.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3115. Tech Report: Making data security an advantage in the AI era
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="5-reasons-the-united-states-air-force-continues-to-operate-the-f--3729.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3729. 5 Reasons The United States Air Force Continues To Operate The F-15 Strike Eagle</a></li><li style="margin-bottom:5px;"><a href="uae-public-holidays-2027-how-to-get-27-days-off-using-eight-days--2813.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2813. UAE public holidays 2027: How to get 27 days off using eight days of annual leave</a></li><li style="margin-bottom:5px;"><a href="pentagon-report-warns-of-chinas-expanding-military-capabilities-i-1276.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1276. Pentagon report warns of China&#x27;s expanding military capabilities, increasing pressure around Taiwan</a></li><li style="margin-bottom:5px;"><a href="the-stories-of-2026-how-etihad-rails-first-passenger-trains-have--2800.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2800. The stories of 2026: How Etihad Rail&#x27;s first passenger trains have transformed the nation</a></li><li style="margin-bottom:5px;"><a href="breaking-south-korea-to-send-no-children-abroad-for-first-time-in-2860.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2860. Breaking: South Korea to send no children abroad for first time in 70 years</a></li><li style="margin-bottom:5px;"><a href="such-retards-leaked-tape-reveals-what-metas-ai-boss-really-thinks-2263.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2263. &quot;Such Retards&quot;: Leaked Tape Reveals What Meta&#x27;s AI Boss Really Thinks Of You</a></li><li style="margin-bottom:5px;"><a href="trumps-truth-social-paid-access-service-and-the-constitution-why--2607.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2607. Trump&#x27;s Truth Social paid-access service and the Constitution: Why a US judge flagged rights violations | Explained</a></li><li style="margin-bottom:5px;"><a href="breaking-nigerian-presidential-candidate-pledges-to-restore-fuel--4037.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4037. Breaking: Nigerian presidential candidate pledges to restore fuel subsidies</a></li><li style="margin-bottom:5px;"><a href="jonathan-massaquoi-former-falcons-defensive-end-and-troy-star-dea-1624.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1624. Jonathan Massaquoi, former Falcons defensive end and Troy star, dead at 38</a></li><li style="margin-bottom:5px;"><a href="3-earnings-notes-from-sm-energys-q3-report-3047.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3047. 3 Earnings Notes from SM Energy&#x27;s Q3 Report</a></li><li style="margin-bottom:5px;"><a href="air-indias-60-crore-ceo-deal-fits-a-tata-pattern-big-pay-big-loss-2648.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2648. Air India&#x27;s ₹60 crore CEO deal fits a Tata pattern: big pay, big losses at unlisted companies</a></li><li style="margin-bottom:5px;"><a href="breaking-glibc-cbrt-is-not-monotonic-3873.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3873. Breaking: Glibc cbrt is not monotonic</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

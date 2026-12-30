@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnchorMap</title>
+    <meta name="description" content="According to recent reports, t-SNE and UMAP put each point next to its neighbours, but the space between clusters means little. Two clusters side by side c">
+    <meta name="keywords" content="anchormap">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews8/artikel/anchormap-1090.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="AnchorMap">
+    <meta property="og:description" content="According to recent reports, t-SNE and UMAP put each point next to its neighbours, but the space between clusters means little. Two clusters side by side c">
+    <meta property="og:image" content="https://jacobgil.github.io/anchormap/images/social.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews8/artikel/anchormap-1090.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T09:16:12+07:00">
+    <meta name="pubdate" content="2026-12-30T08:48:33+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "AnchorMap", "image": ["https://jacobgil.github.io/anchormap/images/social.png"], "datePublished": "2026-12-30T08:48:33+07:00", "dateModified": "2026-12-30T09:16:12+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews8/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews8/artikel/anchormap-1090.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews8/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews8/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "AnchorMap", "item": "https://slametalbarkah.github.io/allnews8/artikel/anchormap-1090.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding AnchorMap?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, t-SNE and UMAP put each point next to its neighbours, but the space between clusters means little. Two clusters side by side can be far apart in the data, so you can't reason from where things sit on the map."}}, {"@type": "Question", "name": "What are the key details about AnchorMap?", "acceptedAnswer": {"@type": "Answer", "text": "AnchorMap keeps both: neighbourhoods as sharp as t-SNE, and a layout you can read like PCA."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-30T08:48:33+07:00">
+    <meta property="article:modified_time" content="2026-12-30T09:16:12+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AnchorMap">
+    <meta name="twitter:description" content="According to recent reports, t-SNE and UMAP put each point next to its neighbours, but the space between clusters means little. Two clusters side by side c">
+    <meta name="twitter:image" content="https://jacobgil.github.io/anchormap/images/social.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>AnchorMap</h1>
+        <div class="meta-line">🌐 Source: <strong>Github</strong> &bull; 📅 <time datetime="2026-12-30T08:48:33+07:00">30 Dec 2026, 08:48 (2 hours ago)</time> &bull; ⏱️ 7 min read (1453 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=AnchorMap%20https://slametalbarkah.github.io/allnews8/artikel/anchormap-1090.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=AnchorMap&url=https://slametalbarkah.github.io/allnews8/artikel/anchormap-1090.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>According to recent reports, t-SNE and UMAP put each point next to its neighbours, but the space between clusters means little.</li><li style='margin-bottom:6px;'>AnchorMap keeps both: neighbourhoods as sharp as t-SNE, and a layout you can read like PCA.</li><li style='margin-bottom:6px;'>Sources indicate that mean over 178 of 180 public datasets, every method at its defaults, one run each.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1090"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1090"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1090"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="AnchorMap" loading="lazy" src="https://jacobgil.github.io/anchormap/images/social.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1090">According to recent reports, t-SNE and UMAP put each point next to its neighbours, but the space between clusters means little. Two clusters side by side can be far apart in the data, so you can't reason from where things sit on the map.</p>
+<p>AnchorMap keeps both: neighbourhoods as sharp as t-SNE, and a layout you can read like PCA.</p>
+<p>Sources indicate that mean over 178 of 180 public datasets, every method at its defaults, one run each. Two datasets on which one method did not finish are left out.</p>
+<p>Lines from one group to every other, coloured by real distance in the data. On a faithful map, longer lines are bluer.</p>
+<p>Sources indicate that X is an array of shape (n_samples, n_features). The GPU engine is used when PyTorch with CUDA is installed; the CPU engine gives the same result for a given seed and thread count every time. Wheels for Linux, macOS and Windows; the GPU engine needs PyTorch with CUDA (Linux, or Windows with Triton).</p>
+<p>In a recent development, each square takes 200,000 random pairs of points and ranks them by distance in the data (across) and on the map (up). A faithful map is a thin diagonal; ρ is the rank correlation.</p>
+<p>Sources indicate that images, text and LLM embeddings, single-cell RNA, tabular data and shapes with a known answer. Click a point in any map: the same data point is picked in all six, and the bands show true distance from it. Under each map: its local scores (neighbours kept) and global scores (distance correlation ρ, DEMaP along the data, and the order of class centres).</p>
+<p>It has been revealed that 180 public datasets: the 71 of the earlier benchmark and 109 added since. Every library at its defaults, one run per dataset (seed 0), all maps scored by the same code. Ranks and means use the 178 datasets on which all 15 methods finished. On each dataset and score the 15 methods are ranked 1 to 15; the ranks are then averaged. Local: LCMC, 10-NN recall, trustworthiness, continuity. Global: distance correlation, DEMaP, class-centre order.</p>
+<p>Industry observers note that how often AnchorMap scores higher than each method. Weak spots stay visible: continuity is where UMAP-style maps and MERIDIAN lead, t-SNE is more trustworthy on most datasets, and two methods score higher on distance correlation on a little over half of the datasets (NCVis+ on 98 of 178, MERIDIAN on 92), although AnchorMap's mean is higher. MERIDIAN also places the class centres better on 106 of 178.</p>
+<p>It has been revealed that warm runs (the second fit in a process). GPU: one RTX 5070 Ti. CPU: 4 threads for AnchorMap, 6 for the other methods. Time includes the neighbour search and moving the data to the GPU.</p>
+<p>Mixture of 20 Gaussians in 50 dimensions, one fit each after a small warm-up (bench/scaling.py). The 1M GPU run peaks at 4.3 GB of GPU memory. The CPU runs had a 10 GB memory limit.</p>
+<p>Fit a map once, then place rows it has never seen with transform. Each fresh row finds its nearest fitted points and is settled among them by the map's own attraction and repulsion. The fitted points stay exactly where they are. Rows do not act on each other, so a row lands in the same place whatever else is in the batch, and nothing is random.</p>
+<p>Paths are recorded from a real run.</p>
+<p>Recent findings suggest that model.transform(X) on the fitted data returns model.embedding_. A fitted model can be pickled.</p>
+<p>Two limits. A row unlike anything in the fitted data is still placed, beside its nearest fitted points, and can sit inside a group it does not belong to. Ask for the novelty score: it is about 1 for rows like the fitted data and grows the less a row resembles them. Compare it with the scores of rows you know to be ordinary, since no single threshold suits every dataset. And upcoming data must be prepared like the fitted data: the same columns in the same order, the same scaling, normalisation or upstream model.</p>
+<p>Five parts; the ablation table below shows what changing each one does on the 71 datasets of the earlier benchmark. Each step is linear in the number of points. Both engines run the same recipe: fused Triton kernels and CUDA graphs on the GPU, C++ with OpenMP on the CPU; their mean scores over the 180 datasets differ by 0.01 or less.</p>
+<p>Recent findings suggest that fresh to dimensionality reduction? This short film covers the history from PCA to AnchorMap.</p>
+<p>Industry observers note that the same run, iteration by iteration. For 25 iterations only the neighbours act, with exaggerated attraction: pieces of the surface form wherever they start. Then the anchors ramp in, point landmarks and cluster centres together, and pull the pieces into the layout of the data; the map settles while they hold it there. The start layout, built from the micro-centres, already puts the pieces roughly in place.</p>
+<p>Without anchors the map ranks higher on neighbour recall and trustworthiness and becomes one of the weakest global methods (distance correlation rank 8.5 instead of 2.2). The cluster term alone recovers only part of that; removing it instead costs little except class-centre order. Switching the anchors on without a ramp, or starting from random positions, tears clusters: continuity falls from rank 7.7 to about 10. Fading the anchors out at the end buys neighbour recall and pays in distance correlation, and the geodesic target alone loses distance correlation. Two rows are trade-offs and not losses: a global weight of 21 and dropping the shared group updates both raise the global ranks and lower the local ones, which is why the first is offered as a preset and is not the default. Some choices are close calls, and we show them as such: a PCA start, perplexity weights alone and skipping the one-time group move rank within a few tenths of the full method, UMAP-style weights alone lose only continuity, and the final refinement mainly improves neighbour recall and trustworthiness.</p>
+<p>AnchorMap brings together methods that already work and makes them fast.</p>
+<p id="sec-mid-1090">Recent findings suggest that t-SNE, the local objective. van der Maaten and Hinton, Visualizing data using t-SNE, JMLR 2008.</p>
+<p>FIt-SNE, repulsion by interpolation on a grid with FFTs. Linderman et al., Nature Methods 2019.</p>
+<p>According to recent reports, openTSNE, the optimiser (gains, momentum, exaggeration schedule) and its FFT repulsion. Poličar, Stražar and Zupan, Journal of Statistical Software 2024.</p>
+<p>UMAP, fuzzy neighbour weights. McInnes, Healy and Melville, 2018.</p>
+<p>LMC and MiCS, the global and cluster objectives. Gildenblat and Pahnke, Dimensionality reduction with strong global structure preservation, Pattern Analysis and Applications 29, 38 (2026).</p>
+<p>Every library ran at its defaults on the same 180 datasets, one run each (seed 0). All scores and timings are in the repository (bench/), with the commands to reproduce them.</p>
+<p>t-SNE: van der Maaten and Hinton, Visualizing data using t-SNE, JMLR 9 (2008); run with openTSNE: Poličar, Stražar and Zupan, Journal of Statistical Software (2024).</p>
+<p>UMAP: McInnes, Healy and Melville, UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction, arXiv:1802.03426 (2018).</p>
+<p>PaCMAP: Wang, Huang, Rudin and Shaposhnik, Understanding how dimension reduction tools work, JMLR 22 (2021).</p>
+<p>LocalMAP: Wang, Sun, Huang and Rudin, Dimension reduction with locally adjusted graphs, AAAI 39 (2025).</p>
+<p>TriMap: Amid and Warmuth, TriMap: Large-scale dimensionality reduction using triplets, arXiv:1910.00204 (2019).</p>
+<p>PHATE: Moon et al., Visualizing structure and transitions in high-dimensional biological data, Nature Biotechnology 37 (2019).</p>
+<p>UMATO: Jeon, Ko, Lee, Jo and Seo, Uniform manifold approximation with two-phase optimization, IEEE VIS (2022).</p>
+<p>DREAMS: Kury, Kobak and Damrich, DREAMS: Preserving both local and global structure in dimensionality reduction, TMLR (2026).</p>
+<p>NCVis+: github.com/SeanPedersen/ncvis-plus, building on NCVis: Artemenkov and Panov, NCVis: Noise contrastive approach for scalable visualization, The Web Conference (2020).</p>
+<p>MERIDIAN: Tarashansky, MERIDIAN: Multi-scale particle-mesh manifold embedding, software v0.7.0 (2026), github.com/openevidence/meridian.</p>
+<p>Sources indicate that cuML UMAP and t-SNE (RAPIDS): Nolet et al., Bringing UMAP closer to the speed of light with GPU acceleration, AAAI 35 (2021). TorchDR: Van Assel et al., github.com/TorchDR/TorchDR (2024). PCA: scikit-learn, Pedregosa et al., JMLR 12 (2011).</p>
+<p>LCMC (neighbours kept beyond chance): Chen and Buja, Local multidimensional scaling for nonlinear dimension reduction, graph drawing, and proximity analysis, JASA 104 (2009).</p>
+<p>Trustworthiness and continuity: Venna and Kaski, Local multidimensional scaling, Neural Networks 19 (2006).</p>
+<p>DEMaP (geodesic distances along the data against map distances): Moon et al., Nature Biotechnology 37 (2019).</p>
+<p id="sec-end-1090">According to recent reports, 10-NN recall: the share of each point's 10 nearest neighbours in the data that are also among its 10 nearest on the map. Distance correlation: Spearman correlation of pairwise distances, data against map. Class-centre order: Spearman correlation of the distances between class means, data against map.</p>
+<p style="margin-top: 25px;">
+<a href="https://jacobgil.github.io/anchormap/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="industry-news-jlos-nsfw-christmas-gift-is-not-for-the-easily-offe-1202.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1202. Industry News: J.Lo’s NSFW Christmas Gift Is Not for th</a></div>
+        <div><a href="300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-wo-1208.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1208. 300 XCMG autonomous, battery-swapping haul trucks get t &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="5-reasons-the-united-states-air-force-continues-to-operate-the-f--3729.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3729. 5 Reasons The United States Air Force Continues To Operate The F-15 Strike Eagle
+        </a>
+        
+        <a href="uae-public-holidays-2027-how-to-get-27-days-off-using-eight-days--2813.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2813. UAE public holidays 2027: How to get 27 days off using eight days of annual leave
+        </a>
+        
+        <a href="pentagon-report-warns-of-chinas-expanding-military-capabilities-i-1276.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1276. Pentagon report warns of China's expanding military capabilities, increasing pressure around Taiwan
+        </a>
+        
+        <a href="the-stories-of-2026-how-etihad-rails-first-passenger-trains-have--2800.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2800. The stories of 2026: How Etihad Rail's first passenger trains have transformed the nation
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="5-reasons-the-united-states-air-force-continues-to-operate-the-f--3729.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3729. 5 Reasons The United States Air Force Continues To Operate The F-15 Strike Eagle</a></li><li style="margin-bottom:5px;"><a href="uae-public-holidays-2027-how-to-get-27-days-off-using-eight-days--2813.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2813. UAE public holidays 2027: How to get 27 days off using eight days of annual leave</a></li><li style="margin-bottom:5px;"><a href="pentagon-report-warns-of-chinas-expanding-military-capabilities-i-1276.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1276. Pentagon report warns of China&#x27;s expanding military capabilities, increasing pressure around Taiwan</a></li><li style="margin-bottom:5px;"><a href="the-stories-of-2026-how-etihad-rails-first-passenger-trains-have--2800.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2800. The stories of 2026: How Etihad Rail&#x27;s first passenger trains have transformed the nation</a></li><li style="margin-bottom:5px;"><a href="breaking-south-korea-to-send-no-children-abroad-for-first-time-in-2860.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2860. Breaking: South Korea to send no children abroad for first time in 70 years</a></li><li style="margin-bottom:5px;"><a href="such-retards-leaked-tape-reveals-what-metas-ai-boss-really-thinks-2263.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2263. &quot;Such Retards&quot;: Leaked Tape Reveals What Meta&#x27;s AI Boss Really Thinks Of You</a></li><li style="margin-bottom:5px;"><a href="trumps-truth-social-paid-access-service-and-the-constitution-why--2607.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2607. Trump&#x27;s Truth Social paid-access service and the Constitution: Why a US judge flagged rights violations | Explained</a></li><li style="margin-bottom:5px;"><a href="breaking-nigerian-presidential-candidate-pledges-to-restore-fuel--4037.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4037. Breaking: Nigerian presidential candidate pledges to restore fuel subsidies</a></li><li style="margin-bottom:5px;"><a href="jonathan-massaquoi-former-falcons-defensive-end-and-troy-star-dea-1624.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1624. Jonathan Massaquoi, former Falcons defensive end and Troy star, dead at 38</a></li><li style="margin-bottom:5px;"><a href="3-earnings-notes-from-sm-energys-q3-report-3047.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3047. 3 Earnings Notes from SM Energy&#x27;s Q3 Report</a></li><li style="margin-bottom:5px;"><a href="air-indias-60-crore-ceo-deal-fits-a-tata-pattern-big-pay-big-loss-2648.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2648. Air India&#x27;s ₹60 crore CEO deal fits a Tata pattern: big pay, big losses at unlisted companies</a></li><li style="margin-bottom:5px;"><a href="breaking-glibc-cbrt-is-not-monotonic-3873.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3873. Breaking: Glibc cbrt is not monotonic</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

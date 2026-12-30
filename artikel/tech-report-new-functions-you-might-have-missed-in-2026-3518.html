@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: New functions you might have missed in 2026</title>
+    <meta name="description" content="Our monthly ClickHouse release posts cover improvements to JOIN performance, fresh ways to query data lakes, and additions to the SQL language. It has been">
+    <meta name="keywords" content="tech, functions, might, missed">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews8/artikel/tech-report-new-functions-you-might-have-missed-in-2026-3518.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: New functions you might have missed in 2026">
+    <meta property="og:description" content="Our monthly ClickHouse release posts cover improvements to JOIN performance, fresh ways to query data lakes, and additions to the SQL language. It has been">
+    <meta property="og:image" content="https://clickhouse.com/_next/image?url=%2Fuploads%2Fnew_functions_2026_banner_7fd8f1e98a.png&w=1200&h=630&q=75">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews8/artikel/tech-report-new-functions-you-might-have-missed-in-2026-3518.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T09:39:20+07:00">
+    <meta name="pubdate" content="2026-12-29T14:38:12+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: New functions you might have missed in 2026", "image": ["https://clickhouse.com/_next/image?url=%2Fuploads%2Fnew_functions_2026_banner_7fd8f1e98a.png&w=1200&h=630&q=75"], "datePublished": "2026-12-29T14:38:12+07:00", "dateModified": "2026-12-30T09:39:20+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews8/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews8/artikel/tech-report-new-functions-you-might-have-missed-in-2026-3518.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews8/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews8/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: New functions you might have missed in 2026", "item": "https://slametalbarkah.github.io/allnews8/artikel/tech-report-new-functions-you-might-have-missed-in-2026-3518.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: New functions you might have missed in 2026?", "acceptedAnswer": {"@type": "Answer", "text": "Our monthly ClickHouse release posts cover improvements to JOIN performance, fresh ways to query data lakes, and additions to the SQL language."}}, {"@type": "Question", "name": "What are the key details about Tech Report: New functions you might have missed in 2026?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that but there are always latest functions that we don’t get around to covering. Following last year’s roundup, this post takes a look at some of the functions introduced in 2026 that haven’t appeared in our monthly release posts."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-29T14:38:12+07:00">
+    <meta property="article:modified_time" content="2026-12-30T09:39:20+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: New functions you might have missed in 2026">
+    <meta name="twitter:description" content="Our monthly ClickHouse release posts cover improvements to JOIN performance, fresh ways to query data lakes, and additions to the SQL language. It has been">
+    <meta name="twitter:image" content="https://clickhouse.com/_next/image?url=%2Fuploads%2Fnew_functions_2026_banner_7fd8f1e98a.png&w=1200&h=630&q=75">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: New functions you might have missed in 2026</h1>
+        <div class="meta-line">🌐 Source: <strong>Clickhouse</strong> &bull; 📅 <time datetime="2026-12-29T14:38:12+07:00">29 Dec 2026, 14:38 (20 hours ago)</time> &bull; ⏱️ 8 min read (1517 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: New functions you might have missed in 2026%20https://slametalbarkah.github.io/allnews8/artikel/tech-report-new-functions-you-might-have-missed-in-2026-3518.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: New functions you might have missed in 2026&url=https://slametalbarkah.github.io/allnews8/artikel/tech-report-new-functions-you-might-have-missed-in-2026-3518.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Our monthly ClickHouse release posts cover improvements to JOIN performance, fresh ways to query data lakes, and additions to the SQL language.</li><li style='margin-bottom:6px;'>It has been revealed that but there are always latest functions that we don’t get around to covering.</li><li style='margin-bottom:6px;'>We can use the system.functions table to find functions with an introduction version from 2026:.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-3518"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-3518"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-3518"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: New functions you might have missed in 2026" loading="lazy" src="https://clickhouse.com/_next/image?url=%2Fuploads%2Fnew_functions_2026_banner_7fd8f1e98a.png&amp;w=1200&amp;h=630&amp;q=75" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-3518">Our monthly ClickHouse release posts cover improvements to JOIN performance, fresh ways to query data lakes, and additions to the SQL language.</p>
+<p>It has been revealed that but there are always latest functions that we don’t get around to covering. Following last year’s roundup, this post takes a look at some of the functions introduced in 2026 that haven’t appeared in our monthly release posts.</p>
+<p>We can use the system.functions table to find functions with an introduction version from 2026:.</p>
+<p>Here's the breakdown by release:.</p>
+<p>We're using naturalSortKey to sort the releases this time rather than a custom UDF like we did in 2025. The naturalSortKey function was introduced in ClickHouse 26.3.</p>
+<p>According to recent reports, the function explorer includes the full 2026 catalog, including functions featured in our monthly release posts. Open it to browse documentation and try examples, or use the “Not covered in release posts” filter to find something you might have missed.</p>
+<p>Let's walk through a few of these functions in more detail.</p>
+<p>ClickHouse gained a family of AI functions that call an LLM or embedding provider directly from SQL. We haven't covered aiClassify or aiTranslate in our monthly release posts, but Andriy Yakovlev and George Larionov wrote a dedicated post, AI Functions in ClickHouse: Upgrade your SQL to the AI age.</p>
+<p>In a recent development, both functions were introduced in ClickHouse 26.4. For a self-managed ClickHouse instance, we'll first configure a named collection with the provider endpoint, model, and API key.</p>
+<p>To follow along, replace sk-... with your own API key.</p>
+<p>Set it as the default named collection for AI text functions:.</p>
+<p>We'll use the hackernews table from the Hacker News dataset guide, following its Parquet loading instructions.</p>
+<p>aiClassify assigns text to one of the supplied categories. Here it classifies three highly scored story titles:.</p>
+<p>The original post reports these results; model responses can vary:.</p>
+<p>According to recent reports, aiTranslate translates text into a target language. Here we translate the same titles into Spanish, using the optional instructions parameter to keep technical terms and product names in English:.</p>
+<p>The original post indicates these translations:.</p>
+<p>For more examples, including generation, filtering, embeddings, and settings for limiting API calls and token usage, see Andriy and George's full post.</p>
+<p>Using the same hackernews table, we can find stories linking directly to GitHub repositories in the ClickHouse organization, excluding links to problems, source files, and other subpages.</p>
+<p>According to recent reports, the fullMatch function requires a regular expression to match the entire string. The existing match function can find a match anywhere within it, so a pattern matching a repository URL could also match the beginning of an issue URL.</p>
+<p>Sources indicate that our pattern allows an HTTP or HTTPS URL, an optional www., and one repository-name path component after ClickHouse/. It also allows a trailing slash:.</p>
+<p>It has been revealed that A URL ending in /ClickHouse/ClickHouse/complications/123 wouldn't match because the extra path falls outside the pattern. Query strings and fragments are excluded too.</p>
+<p>In a recent development, to show which search terms appear in a title, we can use highlight, introduced in ClickHouse 26.4. It wraps matching substrings in markers while preserving the original text's capitalization.</p>
+<p>Recent findings suggest that let's find titles containing both “ClickHouse” and “SQL”. The default markers are  and , but we'll use square brackets to make the output easy to read in a SQL terminal:.</p>
+<p>According to recent reports, matching is ASCII case-insensitive, so the lowercase search terms still highlight ClickHouse and SQL. It matches substrings rather than whole words: notice that sql is also highlighted inside PostgreSQL, ProxySQL, and MySQL.</p>
+<p id="sec-mid-3518">When we want to compare two strings without worrying about capitalization, we usually start by lowercasing both of them. In ClickHouse, we can use lowerUTF8, so ClickHouse and CLICKHOUSE both become clickhouse.</p>
+<p>But lowercasing isn't always enough. Straße and STRASSE become straße and strasse, which still don't match. Full-width letters such as ＣｌｉｃｋＨｏｕｓｅ also remain different from their ordinary equivalents.</p>
+<p>ClickHouse 26.3 introduced normalizeUTF8NFKCCasefold, which combines Unicode compatibility normalization with case folding. This converts full-width letters to their ordinary equivalents and folds ß to ss, as well as handling capitalization.</p>
+<p>Recent findings suggest that it preserves accents. If we also want an accent-insensitive search key, we can apply removeDiacriticsUTF8, introduced in the same release, as a separate step. Let's compare the intermediate values for some example search terms:.</p>
+<p>The gini aggregate function, introduced in ClickHouse 26.8, measures inequality in a set of nonnegative values. A result of zero means that all values are equal and a value of 1 means complete inequality.</p>
+<p>According to recent reports, let's use the San Francisco employee compensation dataset to compare regular pay with pay including overtime. We'll load the complete calendar-year 2025 dataset:.</p>
+<p>This query computes the Gini coefficient for three departments, excluding records with negative regular pay or overtime, and records without positive total pay:.</p>
+<p>Including overtime increases pay inequality in Police and Fire, while Public Health changes very little.</p>
+<p>It has been revealed that as the Principal Partner and Front of Shirt Sponsor of Fulham Football Club, we are avidly following the English Premier League. One hypothesis often put forward is that clubs with bigger wage bills finish higher in the league.</p>
+<p>ClickHouse 26.9's linear regression functions let us test that idea. We'll use regr_r2 to measure how well a straight line fits the relationship, along with regr_slope and regr_intercept to calculate the line itself.</p>
+<p>We've downloaded FBref's estimated annual player wages and combined them with each season's final league standings.</p>
+<p>It has been revealed that the dataset contains 260 records: all 20 clubs in each of the 13 seasons from 2013–14 to 2025–26. Each record represents one club in one season. Wages are in £s and positions run from 1 (champions) to 20.</p>
+<p>We're using annual wages — the independent variable, x — to explain final league position — the dependent variable, y. All three functions expect their arguments in the order (y, x), so we pass league position first and wages second. We'll express wages in £millions to make the slope easier to interpret and fit a separate line for each season:.</p>
+<p>According to recent reports, in 2023–24, the R² value of 0.695 means that this straight-line fit accounts for about 69.5% of the variation in league position across the 20 clubs. There's a clear relationship, but plenty of room for exceptions: Manchester United had the highest wage bill and finished eighth. The weakest fit is in 2015–16, with R² of 0.273: Leicester City won the league despite having only the 17th highest estimated wage bill.</p>
+<p>Recent findings suggest that the slopes are negative because a smaller position number is better. In 2023–24, the slope is -0.0897. Since we divided wages by one million in the query, this means each additional £1 million in annual wages corresponds to a fitted position 0.0897 places higher. We can multiply that by ten to make it easier to picture: an extra £10 million corresponds to 10 × 0.0897 = 0.897 places higher along the fitted line — almost one place.</p>
+<p>Recent findings suggest that the intercept of 18.891 is the fitted league position when annual wages are zero. That isn't a realistic wage bill for a Premier League club — you wouldn't have any players willing to play! It sets the height of the line, while the slope tells us how the fitted position changes as wages increase. Together, they give us:.</p>
+<p>Sources indicate that introduced in ClickHouse 26.6, arrayBottomK returns the smallest K elements of an array. arrayTopK does the reverse, returning the largest K elements. For lap times, these give us a runner's fastest and slowest laps.</p>
+<p>We've compiled a running dataset in a GitHub Gist, covering the Tokyo 2020 Olympics (held in 2021), Oregon 2022 World Championships, and Budapest 2023 World Championships.</p>
+<p>Each row represents one athlete in one race. It contains their name, the competition, race date and distance, and a lap_seconds array with the time taken to complete each full 400-metre lap, in race order.</p>
+<p>We can load the data directly from the gist using url(), which infers the JSONL format and fields:.</p>
+<p>This query finds Joshua Cheptegei's three fastest and three slowest laps in each of his 10,000m finals:.</p>
+<p>It has been revealed that smaller times mean faster laps, so arrayBottomK returns the three fastest in ascending order, while arrayTopK returns the three slowest in descending order. Cheptegei's fastest lap in each race was his final one, at roughly 53–54 seconds.</p>
+<p>In a recent development, his three slowest laps in Oregon were all below 69 seconds, while his slowest in Tokyo was 76.5 seconds. This shows how pacing varied between races; tactics, conditions, and competitors also affect the times.</p>
+<p>If your values are already stored as separate rows, you can use ORDER BY lap_seconds ASC LIMIT 3 to find the three fastest laps overall, or DESC for the three slowest.</p>
+<p id="sec-end-3518">Sources indicate that we covered Top-K dynamic filtering for GROUP BY in the 26.10 release post, which explains how ClickHouse can speed up qualifying GROUP BY ... ORDER BY … LIMIT queries.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-he-959.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech</a></li><li><a href="what-might-2027-bring-ai-fears-may-push-eu-regulators-to-hit-hard-3038.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">[What might 2027 bring?] AI fears may push EU regulators to hit harder against Substantial Tech</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://clickhouse.com/blog/new-functions-2026" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="this-is-not-political-maturity-ppp-slams-hateful-reaction-to-lead-793.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #793. ‘This is not political maturity’: PPP slams ‘hateful’ r</a></div>
+        <div><a href="bmw-could-unveil-its-latest-electric-i1-at-the-2027-munich-motor--1264.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1264. BMW Could Unveil Its Latest Electric i1 At The 2027 Mun &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="what-might-2027-bring-ai-fears-may-push-eu-regulators-to-hit-hard-3038.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3038. [What might 2027 bring?] AI fears may push EU regulators to hit harder against Substantial Tech
+        </a>
+        
+        <a href="tech-report-modern-css-might-make-your-front-end-more-complex-2173.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2173. Tech Report: Modern CSS Might Make Your Front-End More Complex
+        </a>
+        
+        <a href="it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-he-959.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #959. It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech
+        </a>
+        
+        <a href="tech-report-2026-financial-stability-review-launch-4033.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4033. Tech Report: 2026 Financial Stability Review Launch
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="5-reasons-the-united-states-air-force-continues-to-operate-the-f--3729.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3729. 5 Reasons The United States Air Force Continues To Operate The F-15 Strike Eagle</a></li><li style="margin-bottom:5px;"><a href="uae-public-holidays-2027-how-to-get-27-days-off-using-eight-days--2813.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2813. UAE public holidays 2027: How to get 27 days off using eight days of annual leave</a></li><li style="margin-bottom:5px;"><a href="pentagon-report-warns-of-chinas-expanding-military-capabilities-i-1276.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1276. Pentagon report warns of China&#x27;s expanding military capabilities, increasing pressure around Taiwan</a></li><li style="margin-bottom:5px;"><a href="the-stories-of-2026-how-etihad-rails-first-passenger-trains-have--2800.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2800. The stories of 2026: How Etihad Rail&#x27;s first passenger trains have transformed the nation</a></li><li style="margin-bottom:5px;"><a href="breaking-south-korea-to-send-no-children-abroad-for-first-time-in-2860.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2860. Breaking: South Korea to send no children abroad for first time in 70 years</a></li><li style="margin-bottom:5px;"><a href="such-retards-leaked-tape-reveals-what-metas-ai-boss-really-thinks-2263.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2263. &quot;Such Retards&quot;: Leaked Tape Reveals What Meta&#x27;s AI Boss Really Thinks Of You</a></li><li style="margin-bottom:5px;"><a href="trumps-truth-social-paid-access-service-and-the-constitution-why--2607.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2607. Trump&#x27;s Truth Social paid-access service and the Constitution: Why a US judge flagged rights violations | Explained</a></li><li style="margin-bottom:5px;"><a href="breaking-nigerian-presidential-candidate-pledges-to-restore-fuel--4037.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4037. Breaking: Nigerian presidential candidate pledges to restore fuel subsidies</a></li><li style="margin-bottom:5px;"><a href="jonathan-massaquoi-former-falcons-defensive-end-and-troy-star-dea-1624.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1624. Jonathan Massaquoi, former Falcons defensive end and Troy star, dead at 38</a></li><li style="margin-bottom:5px;"><a href="3-earnings-notes-from-sm-energys-q3-report-3047.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3047. 3 Earnings Notes from SM Energy&#x27;s Q3 Report</a></li><li style="margin-bottom:5px;"><a href="air-indias-60-crore-ceo-deal-fits-a-tata-pattern-big-pay-big-loss-2648.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2648. Air India&#x27;s ₹60 crore CEO deal fits a Tata pattern: big pay, big losses at unlisted companies</a></li><li style="margin-bottom:5px;"><a href="breaking-glibc-cbrt-is-not-monotonic-3873.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3873. Breaking: Glibc cbrt is not monotonic</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
