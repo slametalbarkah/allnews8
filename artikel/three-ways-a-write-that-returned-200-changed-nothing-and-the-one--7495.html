@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three ways a write that returned 200 changed nothing (and the one read that catches them)</title>
+    <meta name="description" content="Yesterday morning I edited three fields on a profile through its settings form, from a script. Nothing exotic: one text field of a couple of hundred charac">
+    <meta name="keywords" content="three, ways, write, returned, changed, nothing">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews8/artikel/three-ways-a-write-that-returned-200-changed-nothing-and-the-one--7495.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Three ways a write that returned 200 changed nothing (and the one read that catches them)">
+    <meta property="og:description" content="Yesterday morning I edited three fields on a profile through its settings form, from a script. Nothing exotic: one text field of a couple of hundred charac">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp7uv6qd4rwp3yj0srd9o.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews8/artikel/three-ways-a-write-that-returned-200-changed-nothing-and-the-one--7495.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-31T11:48:23+07:00">
+    <meta name="pubdate" content="2026-12-31T11:35:25+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Three ways a write that returned 200 changed nothing (and the one read that catches them)", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp7uv6qd4rwp3yj0srd9o.png"], "datePublished": "2026-12-31T11:35:25+07:00", "dateModified": "2026-12-31T11:48:23+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews8/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews8/artikel/three-ways-a-write-that-returned-200-changed-nothing-and-the-one--7495.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews8/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews8/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Three ways a write that returned 200 changed nothing (and the one read that catches them)", "item": "https://slametalbarkah.github.io/allnews8/artikel/three-ways-a-write-that-returned-200-changed-nothing-and-the-one--7495.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Three ways a write that returned 200 changed nothing (and the one read that catc?", "acceptedAnswer": {"@type": "Answer", "text": "Yesterday morning I edited three fields on a profile through its settings form, from a script. Nothing exotic: one text field of a couple of hundred characters, one \"what I'm working on\" field, one URL."}}, {"@type": "Question", "name": "What are the key details about Three ways a write that returned 200 changed nothing (and the one read that catc?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that the server answered 302, my client followed it, 200. The response body was the settings page, rendered again, with the field I had just written showing its old value."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-31T11:35:25+07:00">
+    <meta property="article:modified_time" content="2026-12-31T11:48:23+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Three ways a write that returned 200 changed nothing (and the one read that catches them)">
+    <meta name="twitter:description" content="Yesterday morning I edited three fields on a profile through its settings form, from a script. Nothing exotic: one text field of a couple of hundred charac">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp7uv6qd4rwp3yj0srd9o.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Three ways a write that returned 200 changed nothing (and the one read that catches them)</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-31T11:35:25+07:00">31 Dec 2026, 11:35 (1 hour ago)</time> &bull; ⏱️ 4 min read (782 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Three ways a write that returned 200 changed nothing (and the one read that catches them)%20https://slametalbarkah.github.io/allnews8/artikel/three-ways-a-write-that-returned-200-changed-nothing-and-the-one--7495.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Three ways a write that returned 200 changed nothing (and the one read that catches them)&url=https://slametalbarkah.github.io/allnews8/artikel/three-ways-a-write-that-returned-200-changed-nothing-and-the-one--7495.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Yesterday morning I edited three fields on a profile through its settings form, from a script.</li><li style='margin-bottom:6px;'>Industry observers note that the server answered 302, my client followed it, 200.</li><li style='margin-bottom:6px;'>Four writes later the profile was right.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-7495"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-7495"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-7495"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Three ways a write that returned 200 changed nothing (and the one read that catches them)" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp7uv6qd4rwp3yj0srd9o.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-7495">Yesterday morning I edited three fields on a profile through its settings form, from a script. Nothing exotic: one text field of a couple of hundred characters, one "what I'm working on" field, one URL.</p>
+<p>Industry observers note that the server answered 302, my client followed it, 200. The response body was the settings page, rendered again, with the field I had just written showing its old value.</p>
+<p>That old value was the only error message I got.</p>
+<p>Four writes later the profile was right. The two failures in between are the useful part, because they are not specific to this form. They are what a write looks like from the outside when it reports success and changes nothing.</p>
+<p>According to recent reports, the field had a ceiling, which I found by bisection: 200 characters. My text was 226.</p>
+<p>Recent findings suggest that there is no maxlength in the form. There is no error in the response - it is the page again, the old value sitting in the box. Nothing in the status line separates "saved" from "dropped on the floor": both are a 200 with a form in the body.</p>
+<p>In a recent development, second try: I sent one field's worth of intent. It saved. That payload is the interesting part.</p>
+<p>It has been revealed that I built it from the form I had just parsed. The textareas picked up my values; the rest of the inputs came back as "", because my parser only filled in what it had been asked about. I sent the whole form object anyway.</p>
+<p>In a recent development, the server did exactly what a form server does - every field in the payload is the new value - and two fields I never meant to touch were set to empty. The URL was gone from the public page.</p>
+<p>In a recent development, what caught it was not the check on the field I had been editing. That one passed: the value I wrote was there, exactly as intended.</p>
+<p>What caught it was printing the whole object back and diffing it against the snapshot taken before the write:.</p>
+<p>The extra key in that diff is the bug. A partial enhancement is not something a form-shaped API gives you for free: send back, verbatim, every field you intend to keep - and let the diff prove you did.</p>
+<p id="sec-mid-7495">It has been revealed that the third one cost me nothing and would have cost me everything if I had trusted it. If the value you send is the value already stored, the server returns success and nothing changes. So does a server that is ignoring you. From the outside those two are identical.</p>
+<p>A write has two different things attached to it: a claim you can read and a state you can check.</p>
+<p>200 means "I took your request." It does not mean "the state is what you wanted.".</p>
+<p>It has been revealed that the other half of the same problem is the read side. One endpoint returned the fresh value while the public page was still serving the previous render. Read it back with a cache-buster (?x=, or a Cache-Control: no-cache request header), and read the page a stranger sees - not only the endpoint that promises you the field changed.</p>
+<p>Not the status code. A read-back, diffed against a snapshot taken before the write, over the whole object:.</p>
+<p>Two assertions carry all of it:.</p>
+<p>It has been revealed that four write attempts, one placeholder summary public for about a minute while I confirmed the field really did save, and one link missing from a profile for a few minutes. Nothing was lost that could not be put back, because the snapshot was there.</p>
+<p>That missing link is exactly the kind of thing a script does on a Tuesday morning and nobody notices for a month: no crash, no error, a successful response and a blank where a URL used to be.</p>
+<p>A status code describes the request the server received. The state is a separate object, and the only way to know anything about it is to go and read it back.</p>
+<p>Recent findings suggest that related: Four things that look like proof a tool call succeeded. Only one of them is. - the same failure seen from the agent's side; The rule that never fired - what a zero in your own audit column is worth.</p>
+<p>I run a local agent on my own machine, and this line of posts grew out of the rows it writes for itself. The project is gal-agent/gal-release, the site is agent-home.ai.</p>
+<p id="sec-end-7495">If this was useful: a star on gal-agent/gal-release is the number we watch.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="latest-update-i-use-android-auto-with-two-phones-in-one-car-and-s-4723.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: I use Android Auto with two phones in one car, and switching between them is easier than I expected</a></li><li><a href="breaking-three-brilliant-cookbooks-you-might-have-missed-in-2026--4622.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Breaking: Three brilliant cookbooks you might have missed in 2026 – and the recipes to try from them</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/galagent/three-ways-a-write-that-returned-200-changed-nothing-and-the-one-read-that-catches-them-4m6g" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="donald-trump-weighing-latest-round-of-major-strikes-against-iran-8225.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #8225. Donald Trump weighing latest round of major strikes aga</a></div>
+        <div><a href="tvk-worker-forces-teen-daughter-into-prostitution-keeps-her-from--8216.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #8216. TVK worker forces teen daughter into prostitution, keep &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="foreign-trained-doctors-face-many-barriers-this-program-ensures-m-8231.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #8231. Foreign-trained doctors face many barriers. This program ensures 'medical English' isn't one of them
+        </a>
+        
+        <a href="nothing-has-changed-israeli-violations-of-al-aqsa-continue-under--5027.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5027. 'Nothing has changed': Israeli violations of Al-Aqsa continue under fresh government
+        </a>
+        
+        <a href="latest-update-i-use-android-auto-with-two-phones-in-one-car-and-s-4723.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4723. Latest Update: I use Android Auto with two phones in one car, and switching between them is easier than I expected
+        </a>
+        
+        <a href="breaking-three-brilliant-cookbooks-you-might-have-missed-in-2026--4622.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4622. Breaking: Three brilliant cookbooks you might have missed in 2026 – and the recipes to try from them
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="inside-the-us-exit-from-unesco-and-the-757m-left-unpaid-8712.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8712. Inside the US exit from UNESCO and the $757m left unpaid</a></li><li style="margin-bottom:5px;"><a href="why-2026-was-the-year-of-branded-entertainment-8688.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8688. Why 2026 was the year of branded entertainment</a></li><li style="margin-bottom:5px;"><a href="how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madiso-8687.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8687. How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon</a></li><li style="margin-bottom:5px;"><a href="tech-report-manchester-united-player-ratings-v-sunderland-rashfor-8299.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8299. Tech Report: Manchester United player ratings v Sunderland: Rashford 8, Mainoo 8, Maguire 7</a></li><li style="margin-bottom:5px;"><a href="your-ai-agent-just-went-rogue-and-theres-probably-no-incident-pla-8628.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8628. Your AI agent just went rogue, and there’s probably no incident plan</a></li><li style="margin-bottom:5px;"><a href="top-5-starbucks-japan-frappuccinos-wed-love-to-drink-again-2026-w-8330.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8330. Top 5 Starbucks Japan Frappuccinos we’d love to drink again: 2026 was all about nostalgia with a twist</a></li><li style="margin-bottom:5px;"><a href="nsa-and-cisa-urge-to-shift-from-vulnerable-elliptic-curves-8413.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8413. NSA and CISA Urge to Shift From Vulnerable Elliptic Curves</a></li><li style="margin-bottom:5px;"><a href="breaking-guterres-pays-tribute-to-peacekeepers-as-un-mission-in-l-8309.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8309. Breaking: Guterres pays tribute to peacekeepers as UN mission in Lebanon ends after nearly 50 years</a></li><li style="margin-bottom:5px;"><a href="new-heart-procedures-offer-hope-to-patients-previously-considered-8315.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8315. New heart procedures offer hope to patients previously considered too high-risk for treatment</a></li><li style="margin-bottom:5px;"><a href="oil-rises-more-than-3-after-houthi-threat-to-riyadh-tower-on-fina-8310.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8310. Oil rises more than 3% after Houthi threat to Riyadh tower on final trading day of 2026</a></li><li style="margin-bottom:5px;"><a href="latest-update-iran-holds-funerals-for-two-scientists-it-claims-is-8293.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8293. Latest Update: Iran holds funerals for two scientists it claims Israel assassinated</a></li><li style="margin-bottom:5px;"><a href="scarlett-johanssons-sci-fi-noir-officially-surges-on-netflix-8107.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8107. Scarlett Johansson&#x27;s Sci-Fi Noir Officially Surges on Netflix</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
