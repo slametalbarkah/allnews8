@@ -5,9 +5,72 @@
     <link>https://slametalbarkah.github.io/allnews8/</link>
     <description>Curated English news feed for Hardware & Chips.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:44:40 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 07:44:40 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:39:21 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 13:39:21 +0700</pubDate>
     
+            <item>
+                <title>Dyalith: Open-source pure-Rust, zero-CUDA GPU inference for Volta and Blackwell</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/dyalith-open-source-pure-rust-zero-cuda-gpu-inference-for-volta-a-13110.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/dyalith-open-source-pure-rust-zero-cuda-gpu-inference-for-volta-a-13110.html</guid>
+                <pubDate>Fri, 01 Jan 2027 11:25:21 +0700</pubDate>
+                <description>Dyalith is a pure-Rust (std-only) modular GPU inference engine featuring native 128-bit sm_70 (Volta) and sm_120a (Blackwell) SASS assemblers, static kernel verifiers, an OpenAI/SSE server with integrated prompt-injection defense (dyalith-shield), and a live btop-style terminal m...</description>
+            </item>
+            <item>
+                <title>'Let’s just kill them’: How an Intel engineer helped make AMD’s older Ryzen chips faster on Linux</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/lets-just-kill-them-how-an-intel-engineer-helped-make-amds-older--13064.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/lets-just-kill-them-how-an-intel-engineer-helped-make-amds-older--13064.html</guid>
+                <pubDate>Fri, 01 Jan 2027 09:10:00 +0700</pubDate>
+                <description>Linux developers have reportedly found a way to make older AMD processors faster at freeing up memory, and it didn't take a single new line of code. Sources indicate that A patch by Meta engineer Kiryl Shutsemau deletes 67 lines from the Linux kernel. and as a result, in his test...</description>
+            </item>
+            <item>
+                <title>Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quar-13919.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quar-13919.html</guid>
+                <pubDate>Fri, 01 Jan 2027 08:37:01 +0700</pubDate>
+                <description>By Daniel Sparks – Dec 31, 2026 at 8:37PM EST. 10 stocks we like better than VanEck ETF Trust - VanEck Semiconductor ETF ›. With just hours left in 2026, the VanEck Semiconductor ETF (SMH -1.40%) is still up about 19% for the year. That's quite a feat considering the exchange-tra...</description>
+            </item>
+            <item>
+                <title>Latest Update: (2nd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/latest-update-2nd-ld-s-koreas-monthly-exports-hit-us1413-bln-in-d-13822.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/latest-update-2nd-ld-s-koreas-monthly-exports-hit-us1413-bln-in-d-13822.html</guid>
+                <pubDate>Fri, 01 Jan 2027 08:24:29 +0700</pubDate>
+                <description>(ATTN: UPDATES with details in paras 2, 13, 15-17; ADDS 2nd photo). Industry observers note that SEOUL, Jan. 1 (Yonhap) -- South Korea's exports more than doubled from a year earlier to a latest record monthly high of US$141.3 billion in December, driven by a surge in chip shipme...</description>
+            </item>
+            <item>
+                <title>Nvidia app accused of rescanning and rewriting a single 5MB file 30,000 times — but why?</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/nvidia-app-accused-of-rescanning-and-rewriting-a-single-5mb-file--13070.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/nvidia-app-accused-of-rescanning-and-rewriting-a-single-5mb-file--13070.html</guid>
+                <pubDate>Fri, 01 Jan 2027 08:10:00 +0700</pubDate>
+                <description>If you take screenshots with the Nvidia App and your PC's fans spin up every time Windows starts, the two may be connected. A GeForce forum member called JohnB1911 states the app's overlay can rescan an entire capture library at startup, rewriting one 5.3MB index file about 30,00...</description>
+            </item>
+            <item>
+                <title>Breaking: I spent years optimizing Windows for gaming, but most of it was a waste of time</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/breaking-i-spent-years-optimizing-windows-for-gaming-but-most-of--13318.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/breaking-i-spent-years-optimizing-windows-for-gaming-but-most-of--13318.html</guid>
+                <pubDate>Fri, 01 Jan 2027 08:00:22 +0700</pubDate>
+                <description>If you've been a PC gamer long enough, you've probably done your fair share of tweaking Windows, whether it's switching to the High Performance power plan, disabling animations, enabling Game Mode, or even setting a game's process priority to High in Task Manager. I know I have, ...</description>
+            </item>
+            <item>
+                <title>Korea's monthly exports hit $141.3 bil. in Dec. on record chip sales</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales-13060.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales-13060.html</guid>
+                <pubDate>Fri, 01 Jan 2027 07:31:03 +0700</pubDate>
+                <description>Containers are stacked at Pyeongtaek Port in Gyeonggi Province in this Nov. 26, 2026, file photo. Yonhap. South Korea's exports more than doubled from a year earlier to a upcoming record monthly high of $141.3 billion in December, driven by a surge in chip shipments, data showed ...</description>
+            </item>
+            <item>
+                <title>My gaming backlog wasn’t big enough, so I automated collecting free games</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/my-gaming-backlog-wasnt-big-enough-so-i-automated-collecting-free-13326.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/my-gaming-backlog-wasnt-big-enough-so-i-automated-collecting-free-13326.html</guid>
+                <pubDate>Fri, 01 Jan 2027 07:00:21 +0700</pubDate>
+                <description>Industry observers note that there has never been a better time to be a PC gamer. Dozens of games are given away for free each month, and while some might not be worth your time, plenty of these titles are fantastic experiences that are being given away just because they're a bit...</description>
+            </item>
+            <item>
+                <title>Keeping SSH keys off my laptop</title>
+                <link>https://slametalbarkah.github.io/allnews8/artikel/keeping-ssh-keys-off-my-laptop-13084.html</link>
+                <guid>https://slametalbarkah.github.io/allnews8/artikel/keeping-ssh-keys-off-my-laptop-13084.html</guid>
+                <pubDate>Fri, 01 Jan 2027 05:47:00 +0700</pubDate>
+                <description>December 31, 2026Gavin CarothersselfsecurityCC BY 4.0. In a recent development, just want the app? Pocket Signer is an open-source SSH agent and iPhone app (live on GitHub, with TestFlight in Apple review) that keeps long-lived SSH keys off your laptop, signs with Face ID, and de...</description>
+            </item>
             <item>
                 <title>Industry News: Prediction: Nvidia Stock Will Trade at This Price by the End of 2027</title>
                 <link>https://slametalbarkah.github.io/allnews8/artikel/industry-news-prediction-nvidia-stock-will-trade-at-this-price-by-12493.html</link>
@@ -49,71 +112,6 @@
                 <guid>https://slametalbarkah.github.io/allnews8/artikel/amd-vs-intel-heres-the-1-id-buy-heading-into-2027-12521.html</guid>
                 <pubDate>Fri, 01 Jan 2027 03:24:02 +0700</pubDate>
                 <description>By Prosper Junior Bakiny – Dec 31, 2026 at 3:24PM EST. 10 stocks we like better than Advanced Micro Devices ›. Recent findings suggest that there are many great rivalries in the business world that feature two or more corporations competing against one another for decades in an i...</description>
-            </item>
-            <item>
-                <title>Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/prediction-a-10000-investment-in-nvidia-on-the-first-trading-day--12519.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/prediction-a-10000-investment-in-nvidia-on-the-first-trading-day--12519.html</guid>
-                <pubDate>Fri, 01 Jan 2027 03:24:02 +0700</pubDate>
-                <description>By Brett Schafer – Dec 31, 2026 at 3:24PM EST. 10 stocks we like better than Nvidia ›. According to recent reports, the stock market collectively decided that Nvidia (NVDA -1.33%) was worth much less in 2026 than it had previously thought. Due to a host of challenges, some of whi...</description>
-            </item>
-            <item>
-                <title>I gave my old Android phone a new job as a retro gaming handheld, and it plays better than I expected</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/i-gave-my-old-android-phone-a-new-job-as-a-retro-gaming-handheld--12015.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/i-gave-my-old-android-phone-a-new-job-as-a-retro-gaming-handheld--12015.html</guid>
-                <pubDate>Fri, 01 Jan 2027 03:00:20 +0700</pubDate>
-                <description>Mobile phones can now run AAA games, but emulation is still my favorite way of playing games on them. I remember my first-ever mobile phone, 2014's Nokia X, which I used to play God of War: Chains of Olympus on via PPSSPP (a PSP emulator) back in high school. Back then, it was a ...</description>
-            </item>
-            <item>
-                <title>I connected my gaming PC to my home server, and it changed what my homelab can do</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/i-connected-my-gaming-pc-to-my-home-server-and-it-changed-what-my-12030.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/i-connected-my-gaming-pc-to-my-home-server-and-it-changed-what-my-12030.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:30:20 +0700</pubDate>
-                <description>Industry observers note that my home server consists of a decent little mini PC that handles everything I throw at it: Home Assistant, Immich, Jellyfin, AdGuard Home, and a long list of other Docker containers. Its internals give me plenty of headroom, but as useful as it is, the...</description>
-            </item>
-            <item>
-                <title>Nice work if you can get it — Samsung semiconductor employees receive a 100% bonus on their base salary for the second half-year in a row</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/nice-work-if-you-can-get-it-samsung-semiconductor-employees-recei-11427.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/nice-work-if-you-can-get-it-samsung-semiconductor-employees-recei-11427.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:20:00 +0700</pubDate>
-                <description>Samsung Electronics is preparing another substantial employee payout, with semiconductor workers eligible for bonuses reaching 100% of their base salaries for the second half of 2026. The latest allocation matches the performance reward distributed to chip division employees duri...</description>
-            </item>
-            <item>
-                <title>Melissa Wen: Weird colors, fixed: HDR on the Linux desktop with AMD</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/melissa-wen-weird-colors-fixed-hdr-on-the-linux-desktop-with-amd-12666.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/melissa-wen-weird-colors-fixed-hdr-on-the-linux-desktop-with-amd-12666.html</guid>
-                <pubDate>Fri, 01 Jan 2027 00:45:00 +0700</pubDate>
-                <description>It has been revealed that you managed to get an HDR-capable screen, and finally turn on the HDR option in
-your display settings, ready for the glorious future of bright highlights and
-deep colors. Ta-da! :tada:. It has been revealed that but then your screen turns gray-washed, as...</description>
-            </item>
-            <item>
-                <title>The untold story of Jensen Huang-Alice Huang: 5 cities, 2 continents, luxury hotels, wine dates and $820 mn Nvidia deal</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/the-untold-story-of-jensen-huang-alice-huang-5-cities-2-continent-12328.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/the-untold-story-of-jensen-huang-alice-huang-5-cities-2-continent-12328.html</guid>
-                <pubDate>Fri, 01 Jan 2027 00:43:14 +0700</pubDate>
-                <description>Industry observers note that nvidia CEO Jensen Huang's alleged relationship with Chinese businesswoman Alice Huang involved more than private meetings at luxury hotels, wine dates and encounters across five cities on two continents. According to an investigation by The New York T...</description>
-            </item>
-            <item>
-                <title>High-NA EUV unlocks curved chip interconnects that improve chip frequencies</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-f-11368.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-f-11368.html</guid>
-                <pubDate>Fri, 01 Jan 2027 00:00:00 +0700</pubDate>
-                <description>In a recent development, this month, Samsung Electronics, imec, and ASML demonstrated complex curvilinear metal interconnects, or wiring that can bend, instead of running only using straight lines (commonly called Manhattan-style layouts), printed in a single exposure of a High-N...</description>
-            </item>
-            <item>
-                <title>Industry News: Xi Rings In Fresh Year With Taiwan Reunification Talk As Chip Bill &amp; "Donroe Doctrine" Push World Up Escalation Ladder</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/industry-news-xi-rings-in-fresh-year-with-taiwan-reunification-ta-12115.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/industry-news-xi-rings-in-fresh-year-with-taiwan-reunification-ta-12115.html</guid>
-                <pubDate>Thu, 31 Dec 2026 23:40:00 +0700</pubDate>
-                <description>Chinese President Xi Jinping's latest call for reunification with Taiwan came during his Fresh Year's Eve address, in which he noted:. According to recent reports, we hope that more of our fellow compatriots in Taiwan will get involved in promoting the peaceful development of cro...</description>
-            </item>
-            <item>
-                <title>Second Seat lets two people share one Windows gaming PC</title>
-                <link>https://slametalbarkah.github.io/allnews8/artikel/second-seat-lets-two-people-share-one-windows-gaming-pc-12017.html</link>
-                <guid>https://slametalbarkah.github.io/allnews8/artikel/second-seat-lets-two-people-share-one-windows-gaming-pc-12017.html</guid>
-                <pubDate>Thu, 31 Dec 2026 23:04:22 +0700</pubDate>
-                <description>Have you ever been using your PC when someone else in the house wanted to use it too? Growing up, for me, with only one central computer was a genuine pain, and I'm sure plenty of you can relate. According to recent reports, things are different now; obviously, it's not the early...</description>
             </item>
 </channel>
 </rss>
